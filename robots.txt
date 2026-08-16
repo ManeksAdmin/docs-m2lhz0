@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://handbook-57s8ei.salamcuan.sbs/sitemap.xml
